@@ -29,6 +29,8 @@ windows 10 或 11系统
 
 启动后会自动打开浏览器，进入 Gradio 操作界面（默认地址：http://127.0.0.1:7860）。
 
+视频演示：https://www.youtube.com/watch?v=SZ80AkNk_N0
+
 ## 区分说话人音视频语音识别软件下载链接：
 
 https://pan.quark.cn/s/507047487ac0
